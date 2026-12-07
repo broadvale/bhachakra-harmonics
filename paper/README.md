@@ -17,6 +17,10 @@ These three are the short paper. The long illustrated version, written to be lea
 | `long-hindi.md` | Hindi translation |
 | `long-english.md` | English translation |
 
+Designed PDFs of all six texts, ready to read or print, are in `pdf/`:
+`sanskrit.pdf`, `hindi.pdf`, `english.pdf` (short paper) and `long-sanskrit.pdf`,
+`long-hindi.pdf`, `long-english.pdf` (long illustrated version). The Markdown files are the source.
+
 `figures/dev/` holds the figures with Devanagari labels, `figures/en/` with English labels
 (PNG and SVG). `figures/gen.py` draws the SVGs and `figures/render.sh` turns them into PNG.
 
