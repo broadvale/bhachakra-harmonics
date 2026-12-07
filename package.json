@@ -1,0 +1,16 @@
+{
+  "name": "bhachakra-harmonics",
+  "version": "0.1.0",
+  "description": "Classical jyotish relation rules (drishti, gochar, vedha, ashtakavarga) written as exact harmonics on the 12-fold circle, with checks that the two forms give identical answers.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "structure": "node harmonics/structure.mjs",
+    "rules": "node harmonics/rules.mjs",
+    "dasha": "node harmonics/dasha.mjs",
+    "check": "node harmonics/structure.mjs && node harmonics/rules.mjs && node harmonics/dasha.mjs",
+    "examples": "node examples/01-drishti-as-harmonics.mjs && node examples/02-varga-as-angle-times-n.mjs && node examples/03-ashtakavarga-bindus.mjs"
+  },
+  "dependencies": { "astronomy-engine": "^2.1.19" }
+}
