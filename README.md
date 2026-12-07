@@ -8,6 +8,15 @@ circulant matrix is diagonal in the same twelve harmonics of the circle. This re
 those rules in harmonic form, in integers only, and checks by computer that the harmonic form
 and the classical table-reading form give the same answer every time.
 
+## Read the paper
+
+[![Cover and inside pages of the paper](paper/pdf/preview.png)](paper/pdf/long-english.pdf)
+
+| | संस्कृतम् (original) | हिन्दी | English |
+| --- | --- | --- | --- |
+| Long illustrated version, 30 figures (start here) | [PDF](paper/pdf/long-sanskrit.pdf) · [text](paper/long-sanskrit.md) | [PDF](paper/pdf/long-hindi.pdf) · [text](paper/long-hindi.md) | [PDF](paper/pdf/long-english.pdf) · [text](paper/long-english.md) |
+| Short paper (summary) | [PDF](paper/pdf/sanskrit.pdf) · [text](paper/sanskrit.md) | [PDF](paper/pdf/hindi.pdf) · [text](paper/hindi.md) | [PDF](paper/pdf/english.pdf) · [text](paper/english.md) |
+
 ## What this claims, and what it does not
 
 - **It claims** something about the *form* of the calculation: two ways of computing the same
