@@ -25,7 +25,7 @@ and the classical table-reading form give the same answer every time.
 
 | Path | What it holds |
 | --- | --- |
-| `paper/` | The research paper: Sanskrit original, Hindi and English translations. |
+| `paper/` | The research paper: Sanskrit original, Hindi and English translations. A short version and a long illustrated version (`long-*.md`, 30 figures) to learn from. |
 | `harmonics/` | The work itself. `zeta.mjs`: exact arithmetic with ω = e^(2πi/12) kept as four integers. `structure.mjs`, `rules.mjs`, `dasha.mjs`: the three checks. |
 | `examples/` | Three short, commented examples to read first. |
 | `engine/` | The classical calculation the checks compare against: positions (via `astronomy-engine`), Lahiri ayanamsa, vargas, aspects, Vimshottari dasha, ashtakavarga, and the rule tables from Brihat Parashara Hora Shastra and Phaladeepika. |
@@ -85,7 +85,7 @@ throws an error instead of rounding.
 अष्टकवर्ग के शास्त्रीय नियम राशिचक्र के बारह हार्मोनिक में लिखने पर ठीक वही उत्तर देते हैं जो
 पुरानी, सारणी पढ़ने वाली गणना देती है।
 
-- लेख (संस्कृत मूल, हिंदी और अंग्रेज़ी अनुवाद): `paper/`
+- लेख (संस्कृत मूल, हिंदी और अंग्रेज़ी अनुवाद): `paper/` (छोटा लेख, और चित्रों वाला लंबा लेख `long-*.md`)
 - हार्मोनिक गणित और तीनों जाँचें: `harmonics/`
 - पढ़ने के लिए छोटे उदाहरण: `examples/`
 - शास्त्रीय गणना का इंजन: `engine/`
