@@ -4,3 +4,6 @@ node_modules/
 .env.*
 data/*.csv
 data/*.zip
+
+# Scratch files (per-task, never committed)
+.work/
